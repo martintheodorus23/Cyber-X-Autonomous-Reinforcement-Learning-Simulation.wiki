@@ -38,7 +38,7 @@ Starboard Turn Execution (Activation of the left motor)
 
 -0.1 units deducted per frame as a penalty for existence (to incentivize velocity).
 
-Physics Engine Specifications
+### Physics Engine Specifications
 
 The simulation executes within a bespoke physics engine implemented in JavaScript, characterized by the following mechanics:
 
@@ -46,7 +46,7 @@ Differential Steering: Locomotion is governed by independent thrust vectors on t
 
 Inertia & Friction: The agent possesses defined mass and momentum properties, rendering precise control non-trivial and necessitating the algorithmic acquisition of drift compensation strategies.
 
-Procedural Animation Techniques
+### Procedural Animation Techniques
 
 The visual manifestation of the "Plasma Drone" is generated via real-time mathematical computation:
 
@@ -54,7 +54,7 @@ Polar Coordinates: The morphology of the chassis is defined by a polar function 
 
 Reactive Deformation: The mesh undergoes deformation contingent upon motor intensity and velocity, imparting an organic, gelatinous aesthetic to the visual representation.
 
-🛠️ Technological Stack
+## 🛠️ Technological Stack
 
 Programming Language: Vanilla JavaScript (ECMAScript 6 and subsequent iterations)
 
@@ -64,7 +64,7 @@ Styling Framework: TailwindCSS (delivered via Content Delivery Network) for the 
 
 External Dependencies: None; the physics and machine learning logic are authored de novo.
 
-🚀 Execution Procedures
+## 🚀 Execution Procedures
 
 Repository Cloning:
 The repository must be cloned via the following command:
@@ -73,10 +73,10 @@ git clone [https://github.com/martintheodorus23/Cyber-X-Autonomous-Reinforcement
 
 
 
-Initialization:
+### Initialization:
 The index.html file is to be opened within a modern web browser.
 
-Control Modes:
+### Control Modes:
 The "Toggle AI" interface element may be utilized to alternate between Neural Network control and manual keyboard input.
 
 Developed by Martin Theodorus as an experimental inquiry into AI-assisted development and Machine Learning concepts.
